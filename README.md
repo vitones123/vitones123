@@ -1,6 +1,6 @@
 <div align="center">
 
-# Vitor Antonio
+# Vitor Cardoso
 
 ### Analista de Suporte Técnico e Infraestrutura | Rumo a Infraestrutura Sênior, Segurança da Informação & Governança de TI
 
@@ -82,18 +82,18 @@ infraestrutura, segurança e governança avaliarem meu trabalho.
 | ⏳ Próximo | MS-102 — Microsoft 365 Administrator |
 | ⏳ Próximo | COBIT |
 
-Detalhes, resumos de estudo e comprovações em [certifications](https://github.com/vitones123/certifications).
+Detalhes, resumos de estudo e comprovações em [certifications](https://github.com/vitorcardoso-ti/certifications).
 
 ## Projetos em Destaque
 
 | Repositório | Descrição |
 |---|---|
-| [infrastructure-documentation](https://github.com/vitones123/infrastructure-documentation) | Documentação técnica de infraestrutura corporativa (AD, M365, redes, virtualização, backup) |
-| [powershell-toolkit](https://github.com/vitones123/powershell-toolkit) | Scripts de automação em PowerShell para administração de TI |
-| [active-directory-toolkit](https://github.com/vitones123/active-directory-toolkit) | Scripts, GPOs e documentação de Active Directory |
-| [homelab](https://github.com/vitones123/homelab) | Laboratórios pessoais documentados de infraestrutura e segurança |
-| [cybersecurity-checklists](https://github.com/vitones123/cybersecurity-checklists) | Checklists de hardening, controle de acesso e conformidade |
-| [governance-frameworks](https://github.com/vitones123/governance-frameworks) | Material sobre ITIL 4, COBIT e governança de TI |
+| [infrastructure-documentation](https://github.com/vitorcardoso-ti/infrastructure-documentation) | Documentação técnica de infraestrutura corporativa (AD, M365, redes, virtualização, backup) |
+| [powershell-toolkit](https://github.com/vitorcardoso-ti/powershell-toolkit) | Scripts de automação em PowerShell para administração de TI |
+| [active-directory-toolkit](https://github.com/vitorcardoso-ti/active-directory-toolkit) | Scripts, GPOs e documentação de Active Directory |
+| [homelab](https://github.com/vitorcardoso-ti/homelab) | Laboratórios pessoais documentados de infraestrutura e segurança |
+| [cybersecurity-checklists](https://github.com/vitorcardoso-ti/cybersecurity-checklists) | Checklists de hardening, controle de acesso e conformidade |
+| [governance-frameworks](https://github.com/vitorcardoso-ti/governance-frameworks) | Material sobre ITIL 4, COBIT e governança de TI |
 
 Veja a lista completa de repositórios no meu perfil.
 
@@ -116,7 +116,7 @@ Especialista em Infraestrutura
         Gestão de TI
 ```
 
-Roadmap detalhado com metas e prazos em [career-roadmap](https://github.com/vitones123/career-roadmap).
+Roadmap detalhado com metas e prazos em [career-roadmap](https://github.com/vitorcardoso-ti/career-roadmap).
 
 ## Tecnologias Dominadas
 
@@ -136,7 +136,7 @@ Roadmap detalhado com metas e prazos em [career-roadmap](https://github.com/vito
 
 <div align="center">
 
-![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=vitones123&show_icons=true&theme=default&hide_title=false)
+![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=vitorcardoso-ti&show_icons=true&theme=default&hide_title=false)
 
 </div>
 
